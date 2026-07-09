@@ -8,22 +8,22 @@ The goal was to prepare raw data for future analysis by removing duplicates, sta
 
 **Tools Used**
 
-• MySQL
-• MySQL Workbench
+- MySQL
+- MySQL Workbench
 
 **Dataset**
 
 The dataset contains information about company layoffs, including:
 
-• company
-• location
-• industry
-• total_laid_off
-• percentage_laid_off
-• date
-• stage
-• country
-• funds_raised_millions
+- company
+- location
+- industry
+- total_laid_off
+- percentage_laid_off
+- date
+- stage
+- country
+- funds_raised_millions
 
 **Project Steps**
 
@@ -51,9 +51,9 @@ Several text fields were cleaned and standardized.
 
 Examples:
 
-• Trimmed extra spaces from company names
-• Standardized crypto-related industries to Crypto
-• Removed unnecessary punctuation from country names
+- Trimmed extra spaces from company names
+- Standardized crypto-related industries to Crypto
+- Removed unnecessary punctuation from country names
 
 **4. Converted date values**
 
@@ -75,17 +75,17 @@ The helper column row_num was dropped after duplicate handling was completed.
 
 **Key SQL Concepts Used**
 
-• CREATE TABLE
-• INSERT INTO
-• UPDATE
-• DELETE
-• ALTER TABLE
-• CTE
-• ROW_NUMBER()
-• PARTITION BY
-• JOIN
-• STR_TO_DATE()
-• TRIM()
+- CREATE TABLE
+- INSERT INTO
+- UPDATE
+- DELETE
+- ALTER TABLE
+- CTE
+- ROW_NUMBER()
+- PARTITION BY
+- JOIN
+- STR_TO_DATE()
+- TRIM()
 
 **Final Result**
 
